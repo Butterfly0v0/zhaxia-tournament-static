@@ -1,0 +1,57 @@
+{
+  "site": {
+    "title": "炸虾格斗会",
+    "description": "格斗游戏赛事信息、积分排名与成绩查询",
+    "mainSiteUrl": "https://your-main-site.example.com"
+  },
+  "games": [
+    {
+      "id": "game-sf6",
+      "name": "Street Fighter 6",
+      "slug": "sf6",
+      "description": "卡普空出品的 2D 格斗游戏",
+      "isActive": true
+    }
+  ],
+  "tiers": [
+    {
+      "id": "tier-monthly",
+      "name": "月赛"
+    }
+  ],
+  "players": [
+    {
+      "id": "player-demo-1",
+      "nickname": "示例选手",
+      "startGgTag": "DemoPlayer",
+      "startGgUniqueCode": null,
+      "isVirtual": false
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "tournament-demo-1",
+      "title": "示例月赛 #1",
+      "description": "这是一条示例赛事，可直接删除。",
+      "gameId": "game-sf6",
+      "tierId": "tier-monthly",
+      "status": "COMPLETED",
+      "startDate": "2025-01-15T14:00:00.000Z",
+      "regDeadline": "2025-01-14T23:59:00.000Z",
+      "maxPlayers": 32,
+      "startGgUrl": null,
+      "startGgEntrants": [],
+      "lastSyncedAt": null,
+      "registrations": [],
+      "placements": [
+        {
+          "id": "placement-1",
+          "userId": "player-demo-1",
+          "nickname": "示例选手",
+          "placement": 1,
+          "pointsAwarded": 100
+        }
+      ]
+    }
+  ]
+}
